@@ -1,0 +1,20 @@
+{
+  "name": "userbot-ofertas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "for f in src/*.js test/*.js; do node --check \"$f\" || exit 1; done",
+    "test": "node --test",
+    "verify": "npm run check && npm test"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "telegraf": "^4.16.3",
+    "telegram": "^2.26.22"
+  }
+}
